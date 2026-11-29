@@ -7,6 +7,6 @@ export default defineConfig({
   server: { port: 5173, strictPort: true },
   preview: {
     host: '0.0.0.0',
-    allowedHosts: ['easygoing-integrity-production-8671.up.railway.app']
+    allowedHosts: ['adorable-consideration-production-ab7d2a29.up.railway.app']
   }
 })
